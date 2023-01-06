@@ -1,12 +1,24 @@
 # How to access this app
 
-This project was bootstrapped with [Add React Prog](https://github.com/facebook/create-react-app).
+This program can be accessed by download the repository to your local machine
 
-## Available Scripts
+## Access
 
-In the project directory, you can run:
+(These steps are specifically tailored to **Visual Studio Code** but can be adapted to other similar applications)
 
-### `npm start`
+* Select File > Open folder > Downloads > react_flag_program
+
+* Drop-down the **BackEnd** folder and right-click server.js
+
+* Select **Open in Integrated Terminal**
+
+* Making sure it's set to the BackEnd folder, enter 'Node server.js'
+
+* Open up a web browser and enter localhost:4000
+
+* You will be directed to the Homepage
+
+## Using the app
 
 Runs the app in the development mode.\
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
