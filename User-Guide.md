@@ -24,4 +24,8 @@ This program can be accessed by download the repository to your local machine
 
 * The **Profiles** section displays country profiles that have already been added
 
+* Profiles can be edited by selecting the **Edit** button
+
+* Profiles can be deleted by pressing the **Delete** button. Please note that this action cannot be undone.
+
 * The **Add** section allows the user to add more country profiles to the API. A flag is added using a link to an image file. The **Gallery of Sovereign State Flags** on Wikimedia is recommended to maintain the standard size
